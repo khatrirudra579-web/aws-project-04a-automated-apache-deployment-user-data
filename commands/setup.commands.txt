@@ -1,0 +1,16 @@
+# Launch EC2 Instance with User Data
+
+#!/bin/bash
+yum update -y
+yum install httpd -y
+systemctl start httpd
+systemctl enable httpd
+
+cat <<EOF > /var/www/html/index.html
+<h1>Project 04A - Automated Apache Deployment</h1>
+<h2>Created by Rudra</h2>
+EOF
+
+# Verification
+curl localhost
+systemctl status httpd

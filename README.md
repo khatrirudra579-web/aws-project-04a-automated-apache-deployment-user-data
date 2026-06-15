@@ -21,7 +21,7 @@ Automate the deployment of an Apache web server on an Amazon EC2 instance using 
 
 ## User Data Script
 
-```bash
+``bash
 #!/bin/bash
 yum update -y
 yum install httpd -y
